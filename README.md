@@ -1,2 +1,2 @@
-# btech-it-projects
-btech it projects using git hub
+# mini project
+mini projects using git hub
